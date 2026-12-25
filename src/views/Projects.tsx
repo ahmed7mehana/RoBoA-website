@@ -1,5 +1,5 @@
 // react
-import { useState } from "react";
+import { Fragment, useState } from "react";
 
 // assets
 import projectsPageImg from "../assets/projects-page.svg";
@@ -90,13 +90,14 @@ const Projects = () => {
             className="flex gap-12 mt-12 flex-wrap justify-center  "
           >
             {filteredProjects().map((item) => (
-            <a  href="https://expo.dev/artifacts/eas/utcPtPGMLGZbZYShPyTBsE.apk">
-              <Card imgSrc={item.img} title={item.title} V={item.V} />
-            </a>
-               <a  href="https://expo.dev/accounts/ahmed_mehana/projects/forge-app/builds/1dac2a8d-4871-4423-b0a8-0d895c5a7915">
-              <Card imgSrc={item.img} title={item.title} V={item.V} />
-            </a>
-              
+              <Fragment key={item.id}>
+                <a href="https://expo.dev/artifacts/eas/utcPtPGMLGZbZYShPyTBsE.apk">
+                  <Card imgSrc={item.img} title={item.title} V={item.V} />
+                </a>
+                <a href="https://expo.dev/accounts/ahmed_mehana/projects/forge-app/builds/1dac2a8d-4871-4423-b0a8-0d895c5a7915">
+                  <Card imgSrc={item.img} title={item.title} V={item.V} />
+                </a>
+              </Fragment>
             ))}
           </motion.div>
         </div>
