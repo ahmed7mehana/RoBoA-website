@@ -93,6 +93,9 @@ const Projects = () => {
             <a  href="https://expo.dev/artifacts/eas/utcPtPGMLGZbZYShPyTBsE.apk">
               <Card imgSrc={item.img} title={item.title} V={item.V} />
             </a>
+               <a  href="https://expo.dev/accounts/ahmed_mehana/projects/forge-app/builds/1dac2a8d-4871-4423-b0a8-0d895c5a7915">
+              <Card imgSrc={item.img} title={item.title} V={item.V} />
+            </a>
               
             ))}
           </motion.div>
