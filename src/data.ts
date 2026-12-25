@@ -20,10 +20,10 @@ export const projects: Project[] = [
     img: uiUxThree,
     title: "RoBoA",
     V:1
-  },
+  },{
     id: 1,
     category: "app",
-    img: uiUxThree,
+    img: adaptive-icon,
     title: "Forge",
     V:1
   {
